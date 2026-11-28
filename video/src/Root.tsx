@@ -31,6 +31,7 @@ import {VoyagerShort, VoyagerCover, DURATION_FRAMES as VOYAGER_FRAMES} from './v
 import {Y1977Short, Y1977Cover, DURATION_FRAMES as Y1977_FRAMES} from './y1977/Main';
 import {VoyagerLong, DURATION_FRAMES as VLONG_FRAMES} from './voyagerlong/Main';
 import {VoyagerThumbA, VoyagerThumbB, VoyagerThumbC} from './voyagerlong/Thumbs';
+import {SpaceDCShort, SpaceDCCover, DURATION_FRAMES as SPACEDC_FRAMES} from './spacedc/Main';
 import {BlackBoxLong, DURATION_FRAMES as BBL_FRAMES} from './blackboxlong/Main';
 
 export const Root = () => (
@@ -88,6 +89,8 @@ export const Root = () => (
     <Still id="VoyagerThumbA" component={VoyagerThumbA} width={1280} height={720} />
     <Still id="VoyagerThumbB" component={VoyagerThumbB} width={1280} height={720} />
     <Still id="VoyagerThumbC" component={VoyagerThumbC} width={1280} height={720} />
+    <Composition id="SpaceDC" component={SpaceDCShort} durationInFrames={SPACEDC_FRAMES} fps={60} width={1080} height={1920} />
+    <Still id="SpaceDCCover" component={SpaceDCCover} width={1080} height={1920} />
     <Still id="MammothRigTest" component={MammothRigTest} width={1080} height={1920} />
     <Still id="BugRigSheet" component={BugRigSheet} width={1080} height={1920} />
     <Composition id="PlasticHookAfter" component={PlasticHookAfter} durationInFrames={HOOK_V2_FRAMES} fps={60} width={1080} height={1920} />

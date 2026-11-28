@@ -27,6 +27,7 @@ Add a row for every new episode (and every topic the user mentions as already do
 | Why don't we just bring back the woolly mammoth? | Short | made 2026-11-24 |
 | Why don't we just catch up with Voyager 1? (one light-day, 2026-11-18) | Short | made 2026-11-25 |
 | Why don't we just turn Voyager 1 off? (the whole Voyager story) | long-form (~8:50) | made 2026-11-25 |
+| Why don't we just run AI in orbit? (data centers in space, FCC/SpaceX 1M satellites 2026-11-25) | Short | made 2026-11-28 |
 | What was normal when Voyager 1 left Earth? (1977, companion Short) | Short | made 2026-11-25 |
 
 ## Iceberg Short - "Why don't we just tow an iceberg?"
@@ -345,3 +346,18 @@ long-forms from new Shorts (Shorts "Related video" link + pinned comment).
   Pale Blue Dot (PIA23645 crop 1100x1087): Earth is the bright speck at (654, 564) - zoom/circle use that point.
 - Costs: ElevenLabs voice 7,976 + music 1,800 + accidental music scribe 2,145 = ~11,900 credits; Higgsfield 2.5;
   photos and SFX free.
+
+## Space data centers Short - "Why Don't We Just Run AI in Orbit?" (70.8 s) - topical (FCC approval 2026-11-25)
+- News pick: FCC conditionally approved SpaceX's "Starmind" plan for up to 1 million orbital data-center satellites
+  (first by 2033, all by 2040). Hook (scorer 72): "You could run AI on sunlight that almost never sets. The US just
+  approved a million satellites for it. But almost nobody mentions the heat." Payoff: "Space is cold. It's just
+  terrible at taking your heat." Title lint 98 ("Why Don't We Just Run AI in Orbit?"); cover "1 MILLION / SPACE
+  SERVERS?!" with the scientist in the `hot` pose (last covers: shocked, point, phone).
+- 232 words, 84.4 s raw -> 69.0 s (pauses 0.26, atempo 1.13 - long take). Composition `SpaceDC`, cover `SpaceDCCover`,
+  code `video/src/spacedc/`.
+- Higgsfield 1 sheet 2k medium (1.0): server satellite, thermos, server rack, radiator satellite (job 093890a7-...),
+  sprites `public/spacedc/sprites/` with code faces. NASA photos: Pleiades supercomputer, ISS radiators (2021, circles at
+  the white radiator wings), ATV re-entry (brightened crop with the streak circled).
+- Facts: IEA 1.5% of electricity (2024); Google Suncatcher "up to 8x"; vacuum = radiation only; WEF estimate ~100 t
+  radiators per MW vs ~10 t compute; USC/AGU ~30 kg aluminum oxide per 250 kg satellite (modeled).
+- Costs: ElevenLabs 1,273 (voice, Scribe free); Higgsfield 1.0; photos and SFX free.

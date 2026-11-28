@@ -1,0 +1,1 @@
+Would you put your data in orbit? 🛰️ (Bonus: the white panels on the International Space Station aren't solar panels - they're radiators, and the station still needs a whole wall of them to stay cool.)

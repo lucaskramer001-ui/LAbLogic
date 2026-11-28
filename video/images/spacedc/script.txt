@@ -1,0 +1,11 @@
+You could run AI on sunlight that almost never sets. The US just approved a million satellites for it. But almost nobody mentions the heat.
+
+So why don't we just put all our data centers in space?
+
+Down here, data centers already use about one and a half percent of the world's electricity, and AI is growing fast. In the right orbit, a solar panel can make up to eight times more power than on the ground. And space is minus two hundred and seventy degrees. Free cooling, right?
+
+Not quite. Space isn't a fridge. It's a thermos. On Earth, air and water carry the heat away from hot chips. In a vacuum, there's nothing to carry it. The only way out is to glow it away as infrared light, and that's slow. One estimate says a one-megawatt data center in orbit would need about a hundred tons of radiators. That's ten times the weight of the computers.
+
+Radiation flips bits in the chips. When something breaks, no technician is coming. And when an old satellite burns up on the way down, a typical one can leave about thirty kilograms of aluminum oxide in the upper atmosphere, where scientists worry it could slow the ozone layer's recovery.
+
+So the sunlight up there is amazing. Getting rid of the heat is the problem. Space is cold. It's just terrible at taking your heat.

@@ -1,0 +1,29 @@
+{
+  "slug": "spacedc",
+  "note": "Topical Short (FCC approved SpaceX's 1-million-satellite orbital data-center plan on 2026-11-25). Upload private; cover = publish/episodes/spacedc/cover.jpg (separate, by hand). Instagram/TikTok by hand from publish/outbox/spacedc.mp4.",
+  "items": [
+    {
+      "platform": "youtube",
+      "file": "video/out/spacedc/spacedc.mp4",
+      "title": "Why Don't We Just Run AI in Orbit?",
+      "description_file": "publish/episodes/spacedc/youtube-description.md",
+      "comment_file": "publish/episodes/spacedc/pinned-comment.md",
+      "thumbnail": "publish/episodes/spacedc/cover.jpg",
+      "tags": [
+        "data centers in space",
+        "AI data centers in space",
+        "orbital data centers",
+        "SpaceX 1 million satellites",
+        "Starmind",
+        "FCC SpaceX",
+        "space cooling",
+        "why don't we just",
+        "Project Suncatcher",
+        "AI energy",
+        "satellites ozone",
+        "Lab Logic",
+        "science shorts"
+      ]
+    }
+  ]
+}
