@@ -85,3 +85,8 @@ Long-form: upload the SRT in YouTube Studio → Subtitles → Upload file → Wi
 - The first lightning caption was "too vague". Lead with the shocking number in caps, a tension line ("So why
   isn't anyone plugging lightning into the grid?"), tease the answer without giving it ("the answer is painfully
   small 😳"). Stay true: no invented claims. Give 2-3 options in `publish/episodes/<slug>/caption-options.md`.
+
+## Delivering a finished video (user rule, 2026-11-30)
+Every time a video is sent to the user, put the full package in plain text directly under it in the reply:
+the title, the complete YouTube description, and the Instagram + TikTok captions (each in its own copyable block).
+Don't only point to the files.
