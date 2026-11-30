@@ -88,5 +88,5 @@ Long-form: upload the SRT in YouTube Studio → Subtitles → Upload file → Wi
 
 ## Delivering a finished video (user rule, 2026-11-30)
 Every time a video is sent to the user, put the full package in plain text directly under it in the reply:
-the title, the complete YouTube description, and the Instagram + TikTok captions (each in its own copyable block).
+the title, the complete YouTube description, the YouTube tags (comma-separated), and the Instagram + TikTok captions (each in its own copyable block).
 Don't only point to the files.
