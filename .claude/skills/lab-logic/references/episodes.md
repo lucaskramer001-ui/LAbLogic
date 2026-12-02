@@ -373,3 +373,15 @@ long-forms from new Shorts (Shorts "Related video" link + pinned comment).
 - Fresh container note: node_modules and opencv were missing -> `npm install` in video/ and `pip install
   opencv-python-headless` before working.
 - Costs: ElevenLabs 1,324 (voice, Scribe free); Higgsfield 1.0; photos and SFX free.
+
+## Channel audit 2026-12-02 (YouTube RSS, public views only - no Studio data)
+Shorts Nov 10-30: 13 of 15 landed between 1,050 and 1,550 views whatever the topic (GTA 6, Titanic, asteroid,
+mosquitoes...). Outliers: "1 TRILLION trees won't save us?!" 4,955 (the only title NOT in the "Why Don't We Just"
+template; leads with a number + contradiction) and Sahara 2,153. Mammoth 37 (anomaly - check Studio for a
+restriction/claim). Long-forms: Voyager 9 views. Diagnosis: a flat ceiling across topics = the Shorts feed tests each
+video on a small batch and stops; the bottleneck is the first 1-2 seconds and % viewed (Shorts run 62-73 s, ~230
+words, and every one opens with the same "You could... So why don't we just...?" template), not the topic or the
+cover. Note: the hook scorer rated the best performer's hook WEAK (50) - it does not predict Shorts performance.
+Plan: next 3 Shorts at 35-45 s, open on the answer/contradiction as a statement with the payoff visual in frame 0,
+title the claim (number + contradiction), keep "Why don't we just" for the channel identity only in the line
+after. Compare "viewed vs swiped away" and "average % viewed" in Studio against trees/Sahara/Titanic.
