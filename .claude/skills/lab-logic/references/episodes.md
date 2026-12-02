@@ -28,6 +28,7 @@ Add a row for every new episode (and every topic the user mentions as already do
 | Why don't we just catch up with Voyager 1? (one light-day, 2026-11-18) | Short | made 2026-11-25 |
 | Why don't we just turn Voyager 1 off? (the whole Voyager story) | long-form (~8:50) | made 2026-11-25 |
 | Why don't we just run AI in orbit? (data centers in space, FCC/SpaceX 1M satellites 2026-11-25) | Short | made 2026-11-28 |
+| Why don't we just build with ice? (BioPykrete super ice + WWII Project Habakkuk) | Short | made 2026-12-02 |
 | What was normal when Voyager 1 left Earth? (1977, companion Short) | Short | made 2026-11-25 |
 
 ## Iceberg Short - "Why don't we just tow an iceberg?"
@@ -361,3 +362,14 @@ long-forms from new Shorts (Shorts "Related video" link + pinned comment).
 - Facts: IEA 1.5% of electricity (2024); Google Suncatcher "up to 8x"; vacuum = radiation only; WEF estimate ~100 t
   radiators per MW vs ~10 t compute; USC/AGU ~30 kg aluminum oxide per 250 kg satellite (modeled).
 - Costs: ElevenLabs 1,273 (voice, Scribe free); Higgsfield 1.0; photos and SFX free.
+
+## Super ice Short - "Why Don't We Just Build With Ice?" (72.9 s) - topical (BioPykrete, Hebrew Univ., 2026)
+- Hook (scorer 72): "You could make ice ten times stronger with plant fibers, about as strong as concrete. But in 1943, the
+  ice warship never left its lake. Why?" Title lint 98; cover "1943 / WARSHIP?!" (pose `shrug`; "AN ICE" was dropped
+  because the title already says ice).
+- 238 words, 90.4 s raw -> 71.1 s (pauses 0.26, atempo 1.15). Composition `SuperIce`, cover `SuperIceCover`, code
+  `video/src/superice/`. Higgsfield 1 sheet 2k medium (1.0, job 40cb88cc-...): ice aircraft carrier, ice cube,
+  concrete block, glacier. NASA photos: Heimdal Glacier (IceBridge), C-17 on the McMurdo sea-ice runway.
+- Fresh container note: node_modules and opencv were missing -> `npm install` in video/ and `pip install
+  opencv-python-headless` before working.
+- Costs: ElevenLabs 1,324 (voice, Scribe free); Higgsfield 1.0; photos and SFX free.

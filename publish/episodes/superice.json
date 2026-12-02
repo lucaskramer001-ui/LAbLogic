@@ -1,0 +1,29 @@
+{
+  "slug": "superice",
+  "note": "Topical Short (BioPykrete super ice, Hebrew University 2026) + WWII Project Habakkuk. Upload private; cover = publish/episodes/superice/cover.jpg (separate, by hand). Instagram/TikTok by hand from publish/outbox/superice.mp4.",
+  "items": [
+    {
+      "platform": "youtube",
+      "file": "video/out/superice/superice.mp4",
+      "title": "Why Don't We Just Build With Ice?",
+      "description_file": "publish/episodes/superice/youtube-description.md",
+      "comment_file": "publish/episodes/superice/pinned-comment.md",
+      "thumbnail": "publish/episodes/superice/cover.jpg",
+      "tags": [
+        "super ice",
+        "ice as strong as concrete",
+        "BioPykrete",
+        "pykrete",
+        "Project Habakkuk",
+        "ice aircraft carrier",
+        "building with ice",
+        "ice creep",
+        "glaciers",
+        "Antarctica ice runway",
+        "why don't we just",
+        "Lab Logic",
+        "science shorts"
+      ]
+    }
+  ]
+}
