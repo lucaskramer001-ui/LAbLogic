@@ -4,6 +4,11 @@ Everything runs in the Remotion project in `video/` (Remotion 4.0.539, React 19,
 `anthropic-skills:2d-video-animation-skill` (cut-out cartoon Shorts) describes the same animation craft in general
 terms; this file is the Lab Logic-specific version of it.
 
+## Templates to copy (newest first)
+- Short: `src/superice/` (Frost/Warm backgrounds, Prop with face + drips, Photo with overlays, Lbl), `src/spacedc/`.
+- Long-form story: `src/voyagerlong/` (Space/Retro backgrounds, Body sprites with faces, Photo, ReplyTimer,
+  CallsHud, ChapterCard, music track, Thumbs.tsx). Explainer: `src/iceberglong/` + `src/pro/kit.tsx`.
+
 ## Project layout
 ```
 video/
@@ -146,3 +151,14 @@ poses each time; it rewrites `sprites.ts`) → check on a pink sheet. Sprites ar
 - `@remotion/motion-blur` `CameraMotionBlur` on fast movers only (the component must call useCurrentFrame itself);
   directional SVG blur for the whip-pan out of a scene.
 - Stagger text word by word; slam big numbers from 2.6x with a squash on impact.
+
+## Added Nov-Dec 2026
+- New scientist pose `phone` (holding a smartphone, hopeful) - add poses with `video/scripts/prep_add_pose.py
+  <pose> <raw.png>` and add the name to `Pose` in `src/iceberg/Sci.tsx`. 19 poses now (incl. shrug, phone, hot).
+- One-line voice fix (y1977): generate only the new sentence (~40 credits), atempo to the episode's tempo,
+  match loudness to the neighbouring speech, insert at a pause, shift later word times by the inserted length,
+  keep `vo_before_insert.wav` / `words_before_insert.json`.
+- Smooth "move into place" animations: Hermite ease from the live state with matched start velocity; never
+  re-wrap the target each frame (planet teleport bug).
+- Remotion `<image>` inside SVG occasionally shows empty in a single preview still - re-render that second before
+  touching code; verify final frames from the MP4.

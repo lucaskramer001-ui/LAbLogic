@@ -77,3 +77,14 @@ EVERY DAY?!" (nervous, price tags $1 -> $128).
 - "shocked" was used on almost every cover - the user noticed the repetition. Match the pose to the headline:
   question headlines ("WHERE'S MY…?!", "…?!") -> `shrug`; warnings -> `nervous`/`facepalm`; "it works!" -> `thumbs`;
   explaining -> `point`/`present`; only real shock -> `shocked`. Don't reuse the previous episode's cover pose.
+
+## Rules added Nov-Dec 2026
+- Cover text must not repeat the title's words (title "…Build With Ice?" → cover "1943 / WARSHIP?!", not "AN ICE
+  WARSHIP?!"); check with title.py `--thumb`.
+- Big words at 130-150 px clip at the right edge - size down until the last letter has ~40 px margin; look at the
+  exported JPEG every time.
+- Numbers sit on the object they describe (a "69 KB" badge on a phone read as the phone's memory).
+- Pose rotation used so far: shocked (y1977), point / shocked / phone (Voyager thumbs A/B/C), hot (space data
+  centers), shrug (super ice). Pick a different one next time and note it in episodes.md.
+- Long-form: 3 variants (character claim / real photo + number badge / running gag), 1280x720 Stills in the
+  episode's Thumbs.tsx, exported as thumb-a/b/c.jpg.

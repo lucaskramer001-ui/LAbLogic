@@ -68,3 +68,21 @@
 - Slam-in titles (scale 1.3 -> 1) overshoot into the corner HUDs for a frame; use 1.12 and keep titles at y >= 200
   when a HUD sits in the top corners.
 - Thumbnail numbers must sit on the thing they describe ("69 KB" on a phone read as the phone's memory).
+
+## Fixes the user asked for (Nov-Dec 2026) - check these on every video
+- Planets "teleported" into line (angle target re-wrapped per frame) → Hermite ease (production.md).
+- "1 PHONE PHOTO" label hidden under its red bar → labels right-aligned before the bar.
+- Rocket face over the round window → face inside the rocket's transform, under the window.
+- Elephant tail mirrored, legs unattached, tusks missing, smiling mouth; mammoth tail floating → rig test still.
+- Trees floating above the ground; code zebras ugly → ground check; animals from Higgsfield.
+- Same "shocked" cover pose every time → rotate poses.
+- Photo labels outside the card collided with captions → labels inside the photo.
+- Cover clipped at the right edge; cover repeating the title's word → check the JPEG and title.py.
+- Misleading thumbnail number placement ("69 KB" on a phone).
+
+## Process lessons
+- Fresh containers: `npm install` in video/ and `pip install opencv-python-headless` before anything else.
+- Transcribing music on the ElevenLabsMsic connector costs ~1,000 credits per track - never do it.
+- A 9-min music WAV is 100 MB: store MP3 for git.
+- GitHub 503 for ~20 min happened: schedule a retry instead of looping.
+- Long renders: `run_in_background`, then wait on the task notification; never `sleep` loops in the foreground.

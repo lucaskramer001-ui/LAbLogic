@@ -1,8 +1,11 @@
-# Higgsfield pictures (GPT Image 2.5)
+# Higgsfield pictures (GPT Image 2.6, cheap tiers)
 
 ## Settings
-- Model `gpt_image_2_5`, `resolution: 4k`, `quality: high`, `background: transparent`, aspect `2:3` for full
-  body, `1:1` props, `3:2` wide pieces. Cost 4.25 credits each (2k = 2.75). Plan "plus".
+- **Current default (user rule):** model `gpt_image_2_6`, `resolution: 2k` or `1k`, `quality: medium`,
+  `background: transparent`, aspect `2:3` full body, `1:1` props, `3:2` sprite sheets. 1k medium 0.5, 2k medium
+  1.0, 2k high 2.75 (only to fix a flawed draft), 4k high 4.25 (only if the user asks). Reference media role
+  `image_references`. One 2x2 sheet of props per episode, split with OpenCV.
+- (Old, first episodes: `gpt_image_2_5` 4k high at 4.25 each - the user found that too expensive.)
 - Use `generate_image_batch` for several pictures, `jobs_wait` (15 s polls) until done, download `result_url`
   with curl (needs `*.cloudfront.net` allowed in the environment's network settings).
 - Upload a local reference: `media_upload` → curl PUT to `upload_url` with headers `Content-Type: image/png` and

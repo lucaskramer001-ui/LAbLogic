@@ -10,3 +10,9 @@
 | layout_report.py | report cut-off / overlapping / overflowing labels: `python3 layout_report.py layout.jsonl W H` | - |
 
 Run the .mjs scripts from `video/` (they import @remotion/*). Python needs opencv-python-headless, numpy, pillow.
+| voice_short.py | Short, single take: cap pauses 0.26 s + tempo → vo.wav + words.json: `python3 voice_short.py 1.13` | replace `<slug>` in the VO path |
+| prep_add_pose.py | add ONE scientist pose (merge-safe): `python3 prep_add_pose.py <pose> <raw.png>` | add the name to `Pose` in Sci.tsx |
+| srt.py | SRT from words.json: `python3 srt.py words.json <VO_OFFSET> out.srt` | - |
+| stills.mjs | (copy of video/scripts/stills.mjs) | - |
+
+layout-qa.mjs accepts `FROM=<frame> TO=<frame>` env vars to check one window only.

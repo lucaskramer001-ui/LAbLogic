@@ -1,6 +1,6 @@
 ---
 name: lab-logic
-description: Everything needed to produce content for the Lab Logic cartoon-science channel (YouTube Shorts, Instagram Reels, TikTok and 5-7 minute YouTube videos) - brand kit, mascot, voice, script rules, the Remotion + Higgsfield + ElevenLabs production pipeline, thumbnails, titles, descriptions, tags and posting. Use this skill whenever the user asks for a new Lab Logic video, Short, script, topic idea, voiceover, animation, render, thumbnail, title, description, tags, hashtags, pinned comment, platform version or posting plan, or mentions the scientist mascot, the brand kit, "why don't we just...?" topics, or any earlier episode (iceberg, trash into the Sun, woodpecker, hurricane) - even if they don't say "Lab Logic".
+description: Everything needed to produce content for the Lab Logic cartoon-science channel - YouTube Shorts, Instagram Reels, TikTok and long-form YouTube videos (5-9 min, including story videos like the Voyager episode). Brand kit, scientist mascot, script and hook rules, the Remotion + Higgsfield + ElevenLabs production pipeline, real NASA/Commons photos mixed with the cartoon look, music, covers and thumbnails, titles, descriptions, tags, captions, polls, posting, channel analytics and growth lessons, costs, and every mistake already fixed. Use this skill whenever the user asks for a new Lab Logic video, Short, long-form, script, topic idea or news topic, voiceover, animation, render, fix to a video, cover, thumbnail, title, description, tags, hashtags, pinned comment, caption, platform version, posting plan or channel analysis, or mentions the scientist mascot, the brand kit, "why don't we just...?" topics, or any earlier episode - even if they don't say "Lab Logic".
 ---
 
 # Lab Logic production skill
@@ -8,57 +8,93 @@ description: Everything needed to produce content for the Lab Logic cartoon-scie
 Lab Logic is a cartoon science channel. Every video asks **"Why don't we just…?"** about an obvious-sounding
 fix and the scientist mascot finds out why it doesn't work. Tagline: **OBVIOUS FIXES. SURPRISING ANSWERS.**
 
-This skill exists so nothing has to be rediscovered. It holds the brand, every reference picture and ID, the
-working pipeline and the mistakes already made and fixed. Read the reference that matches the step you are on;
-do not guess brand values or tool settings from memory.
+This skill is the channel's memory. It holds the brand, every ID, the working pipeline for Shorts and
+long-form, the user's standing rules and the mistakes already made. Read the reference for the step you are
+on; never guess brand values, tool settings or the user's preferences from memory.
 
 ## Where things are
 
 | What | Where |
 |---|---|
-| Brand kit (colours, fonts, mascot, captions, covers, bios) | `references/brand.md`, original PDF in `assets/brand/` |
-| Script rules + the user's original Short prompt | `references/scripts.md` |
-| Voice, pictures, animation, sound, render, QA | `references/production.md` |
-| Higgsfield prompts, reference IDs, pose list | `references/higgsfield.md` |
-| Thumbnail system (MrBeast-style in the brand look) | `references/thumbnails.md` |
-| Titles, descriptions, tags, chapters, SRT, platforms, posting | `references/packaging.md` |
-| Mistakes already made and how they were fixed | `references/lessons.md` - read before rendering |
-| Episodes made so far, topics used, costs | `references/episodes.md` |
-| Plan for automating the whole pipeline | `references/automation.md` |
-| Remotion project (all code, sprites, sounds, fonts) | `video/` in this repo |
-| Helper scripts (voice, sprite prep, sfx, stills, layout QA) | `scripts/` (originals live in `video/`) |
+| **Short: step-by-step recipe** (template, timings, captions, cover, render, package) | `references/shorts.md` |
+| **Long-form: step-by-step recipe** (story format, retention devices, music, chapters, 3 thumbnails) | `references/longform.md` |
+| Channel growth: analytics, audit findings, what moves views, what to test next | `references/growth.md` - read before choosing a topic or a title |
+| Real photos (NASA, Wikimedia Commons): finding, cropping, credits, Polaroid card | `references/photos.md` |
+| Brand kit (colours, fonts, mascot, captions, covers, bios) | `references/brand.md`, PDF in `assets/brand/` |
+| Topics, script and hook rules, fact-checking | `references/scripts.md` |
+| Voice, pictures, animation, sound, music, QA, render (shared by both formats) | `references/production.md` |
+| Higgsfield prompts, reference IDs, pose list, cheap tiers, rigs | `references/higgsfield.md` |
+| Covers (9:16) and long-form thumbnails (16:9) | `references/thumbnails.md` |
+| Titles, descriptions, tags, captions, polls, SRT, posting, delivery format | `references/packaging.md` |
+| Mistakes already made and their fixes | `references/lessons.md` - read before rendering |
+| Every episode made, its IDs, hooks, costs; channel snapshots | `references/episodes.md` |
+| Automation plan | `references/automation.md` |
+| Remotion project (code, sprites, sounds, photos, fonts) | `video/` in this repo |
+| Helper scripts (voice, sprites, poses, sfx, stills, layout QA, SRT) | `scripts/` (originals live in `video/`) |
+
+## The user's standing rules (decided in past sessions - follow every time)
+
+**Content**
+- Real facts only, from primary or reputable sources; say plainly what came from search snippets or could not be
+  verified; keep hedges ("about", "one estimate", "modeled, not measured"). Press framing ("rivals concrete") gets
+  its caveat in the description.
+- The scientist is the only cartoon human. Real people may appear in archival photos (decided for the Voyager
+  long-form: Flandro, Sagan, the 1972 team) with credits. No game or brand IP beyond names used factually.
+- Mix the cartoon style with real photos (NASA public domain, Commons with CC credit) - the user asked for it.
+- Animals and main characters come from Higgsfield (code-drawn animals looked awful); animate them in code.
+- Topical hooks work (GTA 6, Voyager light-day, FCC satellites, super ice): search the news first when asked
+  for a "viral" or "hot" topic.
+
+**Production**
+- Render everything at **1080p** (no `--scale=2`), 60 fps, −14 LUFS.
+- **Covers are separate JPEGs** (`publish/episodes/<slug>/cover.jpg`), never embedded in the Short; the hook
+  starts at frame 0 and frame 0 is never an empty background.
+- **Cheap characters:** Higgsfield drafts at 1k medium (0.5) or 2k medium (1.0); 2k high (2.75) only to fix a
+  flawed draft; never 4k (4.25) unless asked. One sprite sheet with 3-4 props per episode, split with OpenCV.
+  No paid video generation - animate in code.
+- Check every rig joint and species detail on a test still (tails curve away, legs behind the body, tusks).
+- Vary the scientist's cover pose and match it to the headline; never repeat the previous cover's pose.
+- Long-form: about 9 min for story videos is fine; music beds allowed (ElevenLabs music).
+
+**Delivery and safety**
+- Under every delivered video, paste in plain text: the **title, full YouTube description, YouTube tags
+  (comma-separated), Instagram caption and TikTok caption**, each in its own copyable block.
+- Send files with the file-sending tool as soon as they exist (contact sheets for checks, final MP4 + cover).
+- Commit and push to the working branch after every finished step (trailers per the session's instructions;
+  no model names in commits). Rendered MP4s stay git-ignored; files over 100 MB never go into git
+  (convert music beds to MP3). Shorts for Instagram/TikTok go to `publish/outbox/<slug>.mp4`.
+- Never paste secrets; credentials only as environment variables; the user runs `publish/auth.py` locally.
+  Uploads stay private; nothing gets posted publicly without the user's go-ahead.
+- Answer in the user's language (English or German).
 
 ## Workflow at a glance
 
-1. **Topic + research** (`scripts.md`): pick a new "why don't we just…?" topic not in `episodes.md`, verify the
-   central facts with primary sources (NASA, universities, World Bank, peer-reviewed papers), keep the sources.
-2. **Script** (`scripts.md`): Short = 60-70 s, 190-230 words. Long-form = 5-7 min, ~900-1,100 words.
-   Start straight with the question, no greeting, no hype, no call to action. Say plainly what you could not verify.
-3. **Voice** (`production.md`): ElevenLabs, voice **Tim Riley** (`1gZSmkYVRMS8w1i4plmP`), model `eleven_v4`,
-   1 take. Max 5,000 characters per take: split long scripts. Get word timings with Scribe on the same flow.
-4. **Pictures** (`higgsfield.md`): reuse the 13 existing scientist poses in `video/public/iceberg/sci/`.
-   Make new poses/objects with Higgsfield GPT Image 2.5 (4k, high, transparent), always with the hero picture as
-   reference, then trim and measure with `scripts/prep.py`.
-5. **Animation** (`production.md`): Remotion. Shorts 1080×1920 with brand captions; long-form 1920×1080.
-   Objects with faces, flat colours, ink outlines, labels as pills, beats timed to words with `ph()`/`at()`.
-6. **QA before every final render** (`lessons.md`): run the layout check (`scripts/layout-qa.mjs` +
-   `layout_report.py`) until it reports nothing, then look at contact sheets of every scene.
-7. **Render** at 60 fps (Shorts and long-form 1080p - no `--scale=2`, decided 2026-11-18), normalise audio to −14 LUFS, verify
-   frame count, duration and audio, and pull a few frames from the final file to confirm the fixes are in it.
-8. **Package** (`thumbnails.md`, `packaging.md`): thumbnail (2-3 options), title, description with chapters and
-   sources, tags, hashtags, pinned comment, SRT, and platform captions for Shorts / Reels / TikTok.
-9. **Commit and push** the project to the working branch so the next session can continue.
+1. **Topic** (`growth.md`, `scripts.md`): news search for topical/viral topics, or a fresh "why don't we just…?"
+   not in `episodes.md`. Verify the central facts, keep the sources.
+2. **Hook + script** (`scripts.md`): several hooks scored with `hookscore.py` (a rough filter - see growth.md),
+   script in the channel voice, `wc -w`. Shorts: see the length test in `shorts.md`. Long-form: `longform.md`.
+3. **Voice** (`production.md`): ElevenLabs Tim Riley `1gZSmkYVRMS8w1i4plmP`, `eleven_v4`, 1 take (≤ 5,000
+   chars), Scribe word timings on the same flow (free), `voice.py` to tighten.
+4. **Pictures**: reuse poses/sprites; one cheap Higgsfield sheet (`higgsfield.md`); real photos (`photos.md`).
+5. **Animation** in Remotion: copy the latest template (`video/src/superice/` for Shorts,
+   `video/src/voyagerlong/` for long-form), cue every beat with 2-3-word `ph()` phrases, run the cue-order check.
+6. **QA**: contact sheets + layout check until it prints nothing; look at the stills yourself.
+7. **Render** 1080p60, two-pass loudnorm −14 LUFS, verify frames/duration/LUFS, pull frames from the final file.
+8. **Package** (`packaging.md`, `thumbnails.md`): title (lint with `title.py`), description with sources and
+   photo credits, tags, pinned comment, captions, 2-answer poll; cover JPEG (Short) or 3 thumbnails (long-form).
+9. **Deliver** (file + plain-text package), **log** the episode in `episodes.md` (IDs, hook, costs, lessons),
+   **commit and push**.
 
-## Things that matter most
+## Costs to report at the end of every episode
+ElevenLabs credits (voice ≈ 1 credit per character; Scribe on the voice connector's TTS node = 0; music
+≈ 900 per 3-min track; never Scribe on the music connector - it cost ~1,000 per track), Higgsfield credits
+(0.5 / 1.0 / 2.75 / 4.25 per image by tier), photos and reused SFX free.
 
-- **Brand first.** Colours, Montserrat Black/ExtraBold, ink outlines with hard shadows, the scientist as the only
-  human, objects get simple faces. Details in `brand.md`.
-- **Real facts only.** Every number in the voice-over, on screen or in a description must trace to a source in
-  the episode's notes. Cartoon exaggeration is fine in what characters do, never in the facts.
-- **Check, don't assume.** Labels that leave the frame or overlap were the user's main complaint on the first long
-  video - the layout check exists because of that. A render that "finished" once turned out never to have run;
-  always confirm the file's timestamp and frame count.
-- **Show progress.** Send previews, contact sheets and final files with the file-sending tool as they are ready,
-  and keep the user informed while long renders run.
-- **Network.** This cloud environment needs `upload.higgsfield.ai` and `*.cloudfront.net` allowed for Higgsfield;
-  YouTube itself is blocked (research titles/thumbnails from memory or ask the user for screenshots).
+## Environment notes
+- Fresh containers lose `video/node_modules` and Python packages: run `cd video && npm install` and
+  `pip install opencv-python-headless` first (Chromium is preinstalled under `/opt/pw-browsers/`).
+- Allowed hosts that matter: `upload.higgsfield.ai`, `*.cloudfront.net` (Higgsfield), `images-api.nasa.gov`,
+  `images-assets.nasa.gov` (use https), `commons.wikimedia.org`, `upload.wikimedia.org` (rate-limited - see
+  photos.md). The channel RSS feed (`youtube.com/feeds/videos.xml?channel_id=UCk-qhhhrSOOLCZotQlr2q2w`) works
+  for public view counts; YouTube Studio analytics only via the user.
+- GitHub can return 503 for a while: retry with backoff, schedule a retry, never force-push.

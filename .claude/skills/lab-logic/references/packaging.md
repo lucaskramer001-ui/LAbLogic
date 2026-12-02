@@ -6,7 +6,11 @@
 - End each packaging answer with: **Ship it, or change it?** (the user's preferred close, from the yt-seo skill).
 
 ## Title
-- The question in the "Why Don't We Just…?" format, ≤ ~60 characters, title case.
+- Lint every title with `youtube-agent/skills/yt-package/title.py --title "…" --thumb "<cover text>"`
+  (mobile cut at 40 chars, needs a number/name, no word shared with the cover).
+- Current test (growth.md): Shorts titled as the claim with a number ("1 TRILLION trees won't save us?!" was the
+  only breakout); the "Why Don't We Just…?" question stays in the video and in long-form titles.
+- Old default: the question in the "Why Don't We Just…?" format, ≤ ~60 characters, title case.
 - Examples: "Why Don't We Just Tow an Iceberg for Water?" (Short), "Why Don't We Just Fire Our Trash Into the Sun?" (long).
 - The thumbnail text adds the surprise; the title asks the question.
 
@@ -90,3 +94,10 @@ Long-form: upload the SRT in YouTube Studio → Subtitles → Upload file → Wi
 Every time a video is sent to the user, put the full package in plain text directly under it in the reply:
 the title, the complete YouTube description, the YouTube tags (comma-separated), and the Instagram + TikTok captions (each in its own copyable block).
 Don't only point to the files.
+
+## Files per episode (current)
+`publish/episodes/<slug>/`: youtube-description.md, pinned-comment.md, caption-instagram.md, caption.md (TikTok),
+poll.md (2 answers), cover.jpg (Short) or thumb-a/b/c.jpg + titles.md + subtitles.srt + plan.md (long-form);
+`publish/episodes/<slug>.json` (title, file, description_file, comment_file, thumbnail, captions_file, tags);
+`publish/outbox/<slug>.mp4` for Instagram/TikTok (< 100 MB).
+YouTube refresh token expired → the user uploads by hand; Instagram API blocked by Meta; TikTok manual.

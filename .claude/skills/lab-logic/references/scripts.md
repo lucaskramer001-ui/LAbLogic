@@ -42,8 +42,12 @@ source links.
   its `hookscore.py`, show the top two with their scores, recommend one. The scorer rewards "you" in the first six
   words, a concrete number, a cost/stake word (cost, never, fail, lose) and ending on an open question; it is a
   rough filter, not a promise. Keep the channel rules (no "did you know", no hype, no CTA).
+- The scorer is NOT predictive for Shorts: the best performer (trees, 4,955 views) scored 50/WEAK. Don't let it
+  push every hook into the same "You could… So why don't we just…?" mould - vary the opening, lead with the
+  surprising answer or consequence.
+- Hooks must stay literally true (the 1943 Habakkuk model was plain ice: say "the ice warship", not "made of it").
 
-## Writing rules (Short, 60-70 s)
+## Writing rules (Short) - NOTE: the 2026-12-02 audit says test 35-45 s / ~110-130 words, answer first (shorts.md §0, growth.md); the 60-70 s rules below are the old standard
 - 190-230 words. Tim Riley speaks ~165 wpm raw; after trimming pauses (cap 0.26 s) and `atempo=1.1` a 228-word
   script became 68.6 s. Plan the length with that in mind.
 - First line = the question or surprising statement. Structure: hook → why it seems easy → 2-3 concrete reasons
@@ -68,3 +72,12 @@ source links.
   user to open the links before publishing.
 - Rough physics figures go on screen with a note ("rough figures"); payload figures state their condition
   ("in its strongest setup" for Falcon Heavy's ~64 t, which is without booster recovery).
+
+## Long-form story format (Voyager, 2026-11-25)
+See longform.md: cold-open running gag, chapters in time order with a re-hook line at each end, the title
+question answered near the end, callback last line. 1,373 words → 8:42 voice.
+
+## News topics
+"Search the news for a viral topic" → web searches for the current week's science/tech news, pick the story
+that fits "why don't we just…?" with a visual mechanism (FCC 1M data-center satellites → "run AI in orbit";
+BioPykrete super ice → "build with ice"), then verify with 2-4 targeted searches incl. the caveats.
