@@ -32,6 +32,7 @@ import {Y1977Short, Y1977Cover, DURATION_FRAMES as Y1977_FRAMES} from './y1977/M
 import {VoyagerLong, DURATION_FRAMES as VLONG_FRAMES} from './voyagerlong/Main';
 import {VoyagerThumbA, VoyagerThumbB, VoyagerThumbC} from './voyagerlong/Thumbs';
 import {SpaceDCShort, SpaceDCCover, DURATION_FRAMES as SPACEDC_FRAMES} from './spacedc/Main';
+import {PisaShort, PisaCover, DURATION_FRAMES as PISA_FRAMES} from './pisa/Main';
 import {SuperIceShort, SuperIceCover, DURATION_FRAMES as SUPERICE_FRAMES} from './superice/Main';
 import {BlackBoxLong, DURATION_FRAMES as BBL_FRAMES} from './blackboxlong/Main';
 
@@ -94,6 +95,8 @@ export const Root = () => (
     <Still id="SpaceDCCover" component={SpaceDCCover} width={1080} height={1920} />
     <Composition id="SuperIce" component={SuperIceShort} durationInFrames={SUPERICE_FRAMES} fps={60} width={1080} height={1920} />
     <Still id="SuperIceCover" component={SuperIceCover} width={1080} height={1920} />
+    <Composition id="Pisa" component={PisaShort} durationInFrames={PISA_FRAMES} fps={60} width={1080} height={1920} />
+    <Still id="PisaCover" component={PisaCover} width={1080} height={1920} />
     <Still id="MammothRigTest" component={MammothRigTest} width={1080} height={1920} />
     <Still id="BugRigSheet" component={BugRigSheet} width={1080} height={1920} />
     <Composition id="PlasticHookAfter" component={PlasticHookAfter} durationInFrames={HOOK_V2_FRAMES} fps={60} width={1080} height={1920} />

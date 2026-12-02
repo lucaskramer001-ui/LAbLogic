@@ -30,6 +30,7 @@ Add a row for every new episode (and every topic the user mentions as already do
 | Why don't we just run AI in orbit? (data centers in space, FCC/SpaceX 1M satellites 2026-11-25) | Short | made 2026-11-28 |
 | Why don't we just build with ice? (BioPykrete super ice + WWII Project Habakkuk) | Short | made 2026-12-02 |
 | What was normal when Voyager 1 left Earth? (1977, companion Short) | Short | made 2026-11-25 |
+| Why don't we just straighten the Leaning Tower of Pisa? (fixed ~45 cm 1999-2001, stopped on purpose) | Short (first 35-45 s answer-first test) | made 2026-12-02 |
 
 ## Iceberg Short - "Why don't we just tow an iceberg?"
 - 228 words, 68.6 s after pause trim + atempo 1.1, Tim Riley. Render `video/out/iceberg-lablogic-4K.mp4`
@@ -373,6 +374,26 @@ long-forms from new Shorts (Shorts "Related video" link + pinned comment).
 - Fresh container note: node_modules and opencv were missing -> `npm install` in video/ and `pip install
   opencv-python-headless` before working.
 - Costs: ElevenLabs 1,324 (voice, Scribe free); Higgsfield 1.0; photos and SFX free.
+
+## Pisa Short - "Pisa's tower: fixed 45 cm, then quit?!" (42.5 s) - FIRST Short in the 35-45 s answer-first test
+- Evergreen pick (history/engineering; a news search for the week found only medical studies that don't fit the format).
+- Hook = the answer as a statement, payoff visual in frame 0 (scientist hauling the leaning tower back on a rope):
+  "Engineers straightened the Leaning Tower of Pisa by forty-five centimeters. Then they stopped. On purpose." then
+  "So why don't we just fix it all the way?" Hook scorer: all five options WEAK (48-49, no "you") - ignored per
+  growth.md. Payoff: "Besides, nobody buys a ticket to the Straight Tower of Pisa."
+- 137 words, 51.6 s raw -> 40.8 s (pauses 0.26, atempo 1.13), video 42.5 s. Composition `Pisa`, cover `PisaCover`
+  ("CROOKED / ON PURPOSE?!", pose `rope`), code `video/src/pisa/`. Title lint 100.
+- Higgsfield 1 sheet 2k medium (1.0, job 6bd3f588-c228-420c-a6cf-5446cff3c969): tower drawn UPRIGHT with a plain base
+  for the face (264x641), cement pump, drill rig, banana -> `video/public/pisa/sprites/`. New rig: `Tower` cuts the
+  sprite into a base + 7 floor slices (nested <svg> viewports) so it can lean (`lean`) and bend like a banana (`bend`,
+  degrees per floor joint); each slice carries `data-obj` so the layout check sees the leaning shape, not one big box.
+- Facts (all from search snippets, pages not opened): closed 1990 at ~5.5 degrees; 1934 grout (361 holes, ~80 t) ->
+  small sudden extra tilt; 1995 anchor/ground-freezing attempt -> lurch (PBS NOVA; the search summary gave conflicting
+  dates); soil extraction under the north side 1999-2001, ~44-45 cm at the top (Britannica 44 cm, 48 cm by 2008),
+  ~70 t of soil; "safe for at least 200 years" (committee); curved "like a banana" (Burland, Scientific American).
+  On screen: "ABOUT" over "45 CM", "SAFE, ENGINEERS SAY"; the cartoon lean is exaggerated (said in the description).
+- No real photo this time: Wikimedia Commons answered 429 to every API call and Special:FilePath was blocked.
+- Costs: ElevenLabs 769 (voice, Scribe free); Higgsfield 1.0; SFX reused, 0.
 
 ## Channel audit 2026-12-02 (YouTube RSS, public views only - no Studio data)
 Shorts Nov 10-30: 13 of 15 landed between 1,050 and 1,550 views whatever the topic (GTA 6, Titanic, asteroid,

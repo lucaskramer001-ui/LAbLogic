@@ -86,3 +86,10 @@
 - A 9-min music WAV is 100 MB: store MP3 for git.
 - GitHub 503 for ~20 min happened: schedule a retry instead of looping.
 - Long renders: `run_in_background`, then wait on the task notification; never `sleep` loops in the foreground.
+- Scripted edits to a scene file (python `str.replace` / slicing by `index()`): a phrase that also occurs in an EARLIER
+  scene made a "move this block" edit duplicate half the file (Pisa). Search from the scene's own start
+  (`s.index(x, scene_start)`) and assert the count, or use the Edit tool for moves.
+- Keep the hedge on screen as well as in the description: "45 CM" needed its "ABOUT" pill - check before the render
+  starts, not after (cost one restarted render).
+- Wikimedia Commons can refuse every request for a whole session (429 on the API, FilePath blocked): don't wait on it,
+  ship cartoon-only and say so.

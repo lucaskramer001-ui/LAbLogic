@@ -1,7 +1,7 @@
 # Shorts recipe (YouTube Shorts, Instagram Reels, TikTok) - 1080x1920, 60 fps
 
-Latest working templates: `video/src/superice/` (cleanest), `video/src/spacedc/`, `video/src/y1977/` (photos +
-voice insert). Each Short = `src/<slug>/{Main.tsx, timing.ts, Captions.tsx, words.json}`,
+Latest working templates: `video/src/pisa/` (35-45 s answer-first format, sliced `Tower` rig that leans and bends),
+`video/src/superice/` (cleanest 70 s one, photos), `video/src/spacedc/`, `video/src/y1977/` (photos + voice insert). Each Short = `src/<slug>/{Main.tsx, timing.ts, Captions.tsx, words.json}`,
 `public/<slug>/{vo,sprites,photos}`, `images/<slug>/{script.txt, raw/, photos/, scripts/voice.py}`,
 `publish/episodes/<slug>/…` and `publish/episodes/<slug>.json`.
 
@@ -32,6 +32,8 @@ voice insert). Each Short = `src/<slug>/{Main.tsx, timing.ts, Captions.tsx, word
   caps pauses at 0.26 s, tempo 1.1 normal / 1.04 if the raw take is short / 1.13-1.15 if long → `vo.wav` +
   `words.json`. Copy `words.json` into `src/<slug>/`.
 - Raw → final examples: 84.4 s → 69.0 s (1.13), 90.4 s → 71.1 s (1.15), 75.8 s → 64.0 s (1.04).
+  Short format: 137 words → 51.6 s raw → 40.8 s (1.13) → 42.5 s video. The speech tool's status result already
+  lists the word times, but still run the free transcription to get the downloadable `words.json`.
 - Change one line later without re-recording everything: generate just that sentence, atempo-match, loudness-
   match, splice at a pause, shift later word times (done in y1977: +3.33 s, 40 credits).
 

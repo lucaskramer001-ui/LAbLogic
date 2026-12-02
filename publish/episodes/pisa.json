@@ -1,0 +1,29 @@
+{
+  "slug": "pisa",
+  "note": "First Short in the 35-45 s answer-first test format (growth.md, 2026-12-02). Upload private; cover = publish/episodes/pisa/cover.jpg (separate, by hand). Instagram/TikTok by hand from publish/outbox/pisa.mp4.",
+  "items": [
+    {
+      "platform": "youtube",
+      "file": "video/out/pisa/pisa.mp4",
+      "title": "Pisa's tower: fixed 45 cm, then quit?!",
+      "description_file": "publish/episodes/pisa/youtube-description.md",
+      "comment_file": "publish/episodes/pisa/pinned-comment.md",
+      "thumbnail": "publish/episodes/pisa/cover.jpg",
+      "tags": [
+        "Leaning Tower of Pisa",
+        "Tower of Pisa",
+        "why does the Tower of Pisa lean",
+        "why not straighten the Tower of Pisa",
+        "Pisa tower stabilisation",
+        "soil extraction",
+        "John Burland",
+        "soft clay foundation",
+        "civil engineering",
+        "Italy",
+        "why don't we just",
+        "Lab Logic",
+        "science shorts"
+      ]
+    }
+  ]
+}
